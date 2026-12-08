@@ -34,3 +34,4 @@
 | :--- | :--- | :--- |
 | **[GustoFood Web](https://github.com/hayatiseymen/Next-js-proje)** | Full-stack food ordering & recipe web app with category filtering, favorites, cart, and order tracking. | `Next.js` `Tailwind CSS` `Supabase` |
 | **[GustoFood Mobile](https://github.com/hayatiseymen/expo-go-proje)** | Cross-platform mobile app sharing the same real-time database with the web version. | `React Native` `Expo` `TypeScript` `Supabase` |
+| **[Verde & Luna Butik Otel](https://github.com/hayatiseymen/verde-luna-butik-otel)** | Multi-page boutique hotel website with room filtering, availability check, reservation system, and contact form. | `HTML5` `CSS3` `JavaScript` `Supabase` |
