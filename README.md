@@ -25,13 +25,3 @@
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-
----
-
-### 🚀 Featured Projects
-
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| **[GustoFood Web](https://github.com/hayatiseymen/Next-js-proje)** | Full-stack food ordering & recipe web app with category filtering, favorites, cart, and order tracking. | `Next.js` `Tailwind CSS` `Supabase` |
-| **[GustoFood Mobile](https://github.com/hayatiseymen/expo-go-proje)** | Cross-platform mobile app sharing the same real-time database with the web version. | `React Native` `Expo` `TypeScript` `Supabase` |
-| **[Verde & Luna Butik Otel](https://github.com/hayatiseymen/verde-luna-butik-otel)** | Multi-page boutique hotel website with room filtering, availability check, reservation system, and contact form. | `HTML5` `CSS3` `JavaScript` `Supabase` |
